@@ -1,0 +1,15 @@
+{
+  "/(auth)/login/page": "/login",
+  "/(dashboard)/dashboard/page": "/dashboard",
+  "/(dashboard)/reports/page": "/reports",
+  "/(dashboard)/routes/page": "/routes",
+  "/(dashboard)/users/page": "/users",
+  "/(mobile)/mobile/dashboard/page": "/mobile/dashboard",
+  "/(mobile)/mobile/outlet/[id]/page": "/mobile/outlet/[id]",
+  "/(mobile)/mobile/route/page": "/mobile/route",
+  "/(mobile)/mobile/visit/[id]/page": "/mobile/visit/[id]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}
